@@ -1,7 +1,7 @@
 {
   "title": "全球市場總覽",
-  "lastUpdated": "2026-11-28",
-  "fetchedAt": "2026-11-28T17:30:12+08:00",
+  "lastUpdated": "2026-11-29",
+  "fetchedAt": "2026-11-29T17:30:12+08:00",
   "source": "Yahoo Finance / CNN / TWSE",
   "sentiment": {
     "fearGreed": {
@@ -133,9 +133,9 @@
     {
       "name": "美元指數",
       "symbol": "DX-Y.NYB",
-      "value": 104.01,
-      "change": -0.31,
-      "changePercent": -0.3,
+      "value": 104.03,
+      "change": -0.28,
+      "changePercent": -0.27,
       "flag": "💵"
     },
     {
@@ -157,9 +157,9 @@
     {
       "name": "比特幣",
       "symbol": "BTC-USD",
-      "value": 59583.07,
-      "change": -164.7,
-      "changePercent": -0.28,
+      "value": 58658.83,
+      "change": -1719.37,
+      "changePercent": -2.85,
       "flag": "₿"
     }
   ],
