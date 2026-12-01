@@ -1,27 +1,19 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-11-30",
-  "fetchedAt": "2026-11-30T17:30:02+08:00",
+  "lastUpdated": "2026-12-01",
+  "fetchedAt": "2026-12-01T17:30:00+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
   "note": "資料每日自動更新自台灣證券交易所公開端點。",
   "stocks": [
     {
-      "code": "3706",
-      "name": "神達",
-      "exDate": "2026-11-27",
-      "cashDividend": 0.0,
-      "stockDividend": 0.0,
-      "dividendYield": null
-    },
-    {
       "code": "2543",
       "name": "皇昌",
       "exDate": "2026-11-30",
       "cashDividend": 0.5,
       "stockDividend": 0.0,
-      "dividendYield": 2.0
+      "dividendYield": 1.95
     },
     {
       "code": "00939",
@@ -29,7 +21,7 @@
       "exDate": "2026-12-01",
       "cashDividend": 0.15,
       "stockDividend": 0.0,
-      "dividendYield": 0.69
+      "dividendYield": 0.68
     },
     {
       "code": "00984D",
@@ -45,31 +37,31 @@
       "exDate": "2026-12-02",
       "cashDividend": 0.138,
       "stockDividend": 0.0,
-      "dividendYield": 2.08
+      "dividendYield": 1.96
     },
     {
       "code": "00946",
       "name": "群益科技高息成長",
       "exDate": "2026-12-03",
-      "cashDividend": 0.0,
+      "cashDividend": 0.058,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.44
     },
     {
       "code": "00953B",
       "name": "群益優選非投等債",
       "exDate": "2026-12-03",
-      "cashDividend": 0.0,
+      "cashDividend": 0.067,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.7
     },
     {
       "code": "00985B",
       "name": "群益ESG投等債0-5",
       "exDate": "2026-12-03",
-      "cashDividend": 0.0,
+      "cashDividend": 0.053,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.51
     },
     {
       "code": "020038",
@@ -77,7 +69,7 @@
       "exDate": "2026-12-03",
       "cashDividend": 0.491,
       "stockDividend": 0.0,
-      "dividendYield": 3.7
+      "dividendYield": 3.63
     },
     {
       "code": "1437",
@@ -85,7 +77,7 @@
       "exDate": "2026-12-03",
       "cashDividend": 0.624652,
       "stockDividend": 0.0,
-      "dividendYield": 2.14
+      "dividendYield": 2.12
     },
     {
       "code": "2345",
@@ -101,7 +93,7 @@
       "exDate": "2026-12-04",
       "cashDividend": 0.199892,
       "stockDividend": 0.0,
-      "dividendYield": 0.34
+      "dividendYield": 0.31
     },
     {
       "code": "7780",
@@ -109,7 +101,7 @@
       "exDate": "2026-12-04",
       "cashDividend": 0.141372,
       "stockDividend": 0.0,
-      "dividendYield": 1.01
+      "dividendYield": 1.0
     },
     {
       "code": "2646",
@@ -141,7 +133,7 @@
       "exDate": "2026-12-08",
       "cashDividend": 1.0,
       "stockDividend": 0.0,
-      "dividendYield": 1.31
+      "dividendYield": 1.26
     },
     {
       "code": "6277",
@@ -149,7 +141,7 @@
       "exDate": "2026-12-08",
       "cashDividend": 2.3,
       "stockDividend": 0.0,
-      "dividendYield": 3.47
+      "dividendYield": 3.41
     },
     {
       "code": "00940",
@@ -165,7 +157,7 @@
       "exDate": "2026-12-10",
       "cashDividend": 7.000001,
       "stockDividend": 0.0,
-      "dividendYield": 0.32
+      "dividendYield": 0.31
     },
     {
       "code": "6438",
@@ -173,7 +165,7 @@
       "exDate": "2026-12-10",
       "cashDividend": 3.0,
       "stockDividend": 0.0,
-      "dividendYield": 2.24
+      "dividendYield": 2.11
     },
     {
       "code": "6657",
@@ -189,7 +181,7 @@
       "exDate": "2026-12-11",
       "cashDividend": 0.386678,
       "stockDividend": 0.02416742,
-      "dividendYield": 0.48
+      "dividendYield": 0.46
     },
     {
       "code": "6994",
@@ -197,7 +189,7 @@
       "exDate": "2026-12-11",
       "cashDividend": 0.6067,
       "stockDividend": 0.0,
-      "dividendYield": 3.76
+      "dividendYield": 3.85
     },
     {
       "code": "00401A",
@@ -208,8 +200,48 @@
       "dividendYield": null
     },
     {
+      "code": "00730",
+      "name": "富邦臺灣優質高息",
+      "exDate": "2026-12-16",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "exDate": "2026-12-16",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00900",
+      "name": "富邦特選高股息30",
+      "exDate": "2026-12-16",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
       "code": "00919",
       "name": "群益台灣精選高息",
+      "exDate": "2026-12-16",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00921",
+      "name": "兆豐龍頭等權重",
+      "exDate": "2026-12-16",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00943",
+      "name": "兆豐電子高息等權",
       "exDate": "2026-12-16",
       "cashDividend": 0.0,
       "stockDividend": 0.0,
@@ -226,6 +258,22 @@
     {
       "code": "00972",
       "name": "野村日本動能高息",
+      "exDate": "2026-12-16",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "009802",
+      "name": "富邦旗艦50",
+      "exDate": "2026-12-16",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "009809",
+      "name": "富邦淨零ESG50",
       "exDate": "2026-12-16",
       "cashDividend": 0.0,
       "stockDividend": 0.0,
@@ -253,7 +301,15 @@
       "exDate": "2026-12-17",
       "cashDividend": 0.8,
       "stockDividend": 0.0,
-      "dividendYield": 1.88
+      "dividendYield": 1.81
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "exDate": "2026-12-18",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
     },
     {
       "code": "00713",
@@ -277,7 +333,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.47
+      "dividendYield": 2.53
     }
   ]
 }
