@@ -1,21 +1,21 @@
 {
   "title": "全球市場總覽",
-  "lastUpdated": "2026-12-02",
-  "fetchedAt": "2026-12-02T17:30:15+08:00",
+  "lastUpdated": "2026-12-03",
+  "fetchedAt": "2026-12-03T17:30:15+08:00",
   "source": "Yahoo Finance / CNN / TWSE",
   "sentiment": {
     "fearGreed": {
-      "value": 31,
-      "previous": 35,
+      "value": 37,
+      "previous": 32,
       "label": "恐懼",
       "source": "CNN Fear & Greed Index",
       "sourceUrl": "https://www.cnn.com/markets/fear-and-greed"
     },
     "vix": {
-      "value": 19.72,
-      "previous": 26.8,
-      "change": -7.08,
-      "changePercent": -26.42,
+      "value": 18.92,
+      "previous": 23.81,
+      "change": -4.89,
+      "changePercent": -20.54,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
     }
@@ -24,28 +24,28 @@
     "signals": [
       {
         "name": "F&G",
-        "value": 31,
+        "value": 37,
         "threshold": "<25",
         "triggered": false,
         "desc": "恐懼貪婪指數低於 25"
       },
       {
         "name": "VIX",
-        "value": 19.7,
+        "value": 18.9,
         "threshold": ">28",
         "triggered": false,
         "desc": "波動率指數高於 28"
       },
       {
         "name": "RSI",
-        "value": 49.4,
+        "value": 49.2,
         "threshold": "<35",
         "triggered": false,
         "desc": "S&P 500 RSI(14) 低於 35"
       },
       {
         "name": "200MA",
-        "value": 0.6,
+        "value": 0.5,
         "unit": "%",
         "threshold": "<-5%",
         "triggered": false,
@@ -69,97 +69,97 @@
     {
       "name": "台灣加權",
       "symbol": "^TWII",
-      "value": 41252.01,
-      "change": 2100.2,
-      "changePercent": 5.36,
+      "value": 42043.09,
+      "change": 2735.01,
+      "changePercent": 6.96,
       "flag": "🇹🇼"
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": 7404.2,
-      "change": 167.03,
-      "changePercent": 2.31,
+      "value": 7401.26,
+      "change": 200.17,
+      "changePercent": 2.78,
       "flag": "🇺🇸"
     },
     {
       "name": "NASDAQ 100",
       "symbol": "^NDX",
-      "value": 27523.77,
-      "change": 777.67,
-      "changePercent": 2.91,
+      "value": 27367.56,
+      "change": 1153.39,
+      "changePercent": 4.4,
       "flag": "🇺🇸"
     },
     {
       "name": "道瓊工業",
       "symbol": "^DJI",
-      "value": 50935.33,
-      "change": 1340.02,
-      "changePercent": 2.7,
+      "value": 51257.32,
+      "change": 1238.62,
+      "changePercent": 2.48,
       "flag": "🇺🇸"
     },
     {
       "name": "費半指數",
       "symbol": "^SOX",
-      "value": 9883.19,
-      "change": 295.14,
-      "changePercent": 3.08,
+      "value": 9626.8,
+      "change": 794.3,
+      "changePercent": 8.99,
       "flag": "🇺🇸"
     },
     {
       "name": "日經 225",
       "symbol": "^N225",
-      "value": 60632.73,
-      "change": 3133.57,
-      "changePercent": 5.45,
+      "value": 61609.9,
+      "change": 2898.79,
+      "changePercent": 4.94,
       "flag": "🇯🇵"
     },
     {
       "name": "恆生指數",
       "symbol": "^HSI",
-      "value": 22663.35,
-      "change": 697.34,
-      "changePercent": 3.17,
+      "value": 22536.62,
+      "change": 309.74,
+      "changePercent": 1.39,
       "flag": "🇭🇰"
     },
     {
       "name": "USD/TWD",
       "symbol": "USDTWD=X",
-      "value": 32.97,
-      "change": -0.22,
-      "changePercent": -0.66,
+      "value": 32.96,
+      "change": 0.05,
+      "changePercent": 0.15,
       "flag": "💱"
     },
     {
       "name": "美元指數",
       "symbol": "DX-Y.NYB",
-      "value": 104.72,
-      "change": 1.05,
-      "changePercent": 1.01,
+      "value": 105.04,
+      "change": 0.65,
+      "changePercent": 0.62,
       "flag": "💵"
     },
     {
       "name": "黃金",
       "symbol": "GC=F",
-      "value": 3648.8,
-      "change": 113.0,
-      "changePercent": 3.2,
+      "value": 3681.0,
+      "change": 15.2,
+      "changePercent": 0.41,
       "flag": "🥇"
     },
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
-      "value": 87.21,
-      "change": 3.53,
-      "changePercent": 4.22,
+      "value": 86.66,
+      "change": 4.26,
+      "changePercent": 5.17,
       "flag": "🛢️"
     },
     {
       "name": "比特幣",
       "symbol": "BTC-USD",
-      "value": 59774.68,
-      "change": 453.26,
-      "changePercent": 0.76,
+      "value": 55289.98,
+      "change": -4669.5,
+      "changePercent": -7.79,
       "flag": "₿"
     }
   ],
@@ -168,7 +168,7 @@
   "macro": {
     "us10y": {
       "label": "美債 10Y 殖利率",
-      "value": 5.05,
+      "value": 5.08,
       "unit": "%"
     },
     "us13w": {
@@ -178,7 +178,7 @@
     },
     "yieldSpread": {
       "label": "10Y−13W 利差",
-      "value": 0.84,
+      "value": 0.87,
       "unit": "%",
       "status": "正常"
     },
@@ -192,20 +192,20 @@
   "macroSource": "U.S. Treasury / Fed",
   "macroSourceUrl": "https://finance.yahoo.com/markets/bonds/",
   "institutional": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "foreign": {
       "label": "外資",
-      "value": -2.67,
+      "value": 363.21,
       "unit": "億"
     },
     "investment": {
       "label": "投信",
-      "value": 49.01,
+      "value": 90.96,
       "unit": "億"
     },
     "dealer": {
       "label": "自營商",
-      "value": -56.95,
+      "value": 72.3,
       "unit": "億"
     },
     "source": "TWSE 證交所",
@@ -230,7 +230,7 @@
         "note": "趨勢健康"
       }
     },
-    "summary": "F&G 31（恐懼），RSI 49.4，EFFR 3.89%，殖利率曲線正常。規則綜合判定：中性偏多。",
+    "summary": "F&G 37（恐懼），RSI 49.2，EFFR 3.89%，殖利率曲線正常。規則綜合判定：中性偏多。",
     "disclaimer": "規則系統分析，僅供參考，不構成投資建議"
   }
 }
