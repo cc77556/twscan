@@ -1,35 +1,19 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-03",
-  "fetchedAt": "2026-12-03T17:30:05+08:00",
+  "lastUpdated": "2026-12-04",
+  "fetchedAt": "2026-12-04T17:30:04+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
   "note": "資料每日自動更新自台灣證券交易所公開端點。",
   "stocks": [
     {
-      "code": "00939",
-      "name": "統一台灣高息動能",
-      "exDate": "2026-12-01",
-      "cashDividend": 0.15,
-      "stockDividend": 0.0,
-      "dividendYield": 0.69
-    },
-    {
-      "code": "00984D",
-      "name": "主動聯博全球非投",
-      "exDate": "2026-12-01",
-      "cashDividend": 0.085,
-      "stockDividend": 0.0,
-      "dividendYield": 0.89
-    },
-    {
       "code": "00406A",
       "name": "主動中信台灣收益",
       "exDate": "2026-12-02",
       "cashDividend": 0.138,
       "stockDividend": 0.0,
-      "dividendYield": 2.01
+      "dividendYield": 1.91
     },
     {
       "code": "00946",
@@ -37,7 +21,7 @@
       "exDate": "2026-12-03",
       "cashDividend": 0.058,
       "stockDividend": 0.0,
-      "dividendYield": 0.45
+      "dividendYield": 0.44
     },
     {
       "code": "00953B",
@@ -45,7 +29,7 @@
       "exDate": "2026-12-03",
       "cashDividend": 0.067,
       "stockDividend": 0.0,
-      "dividendYield": 0.69
+      "dividendYield": 0.7
     },
     {
       "code": "00985B",
@@ -61,7 +45,7 @@
       "exDate": "2026-12-03",
       "cashDividend": 0.491,
       "stockDividend": 0.0,
-      "dividendYield": 3.63
+      "dividendYield": 3.72
     },
     {
       "code": "1437",
@@ -69,7 +53,7 @@
       "exDate": "2026-12-03",
       "cashDividend": 0.624652,
       "stockDividend": 0.0,
-      "dividendYield": 2.08
+      "dividendYield": 2.11
     },
     {
       "code": "2345",
@@ -85,7 +69,7 @@
       "exDate": "2026-12-04",
       "cashDividend": 0.199892,
       "stockDividend": 0.0,
-      "dividendYield": 0.33
+      "dividendYield": 0.3
     },
     {
       "code": "7780",
@@ -107,9 +91,9 @@
       "code": "00400A",
       "name": "主動國泰動能高息",
       "exDate": "2026-12-08",
-      "cashDividend": 0.0,
+      "cashDividend": 0.06,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.49
     },
     {
       "code": "4414",
@@ -125,7 +109,7 @@
       "exDate": "2026-12-08",
       "cashDividend": 1.0,
       "stockDividend": 0.0,
-      "dividendYield": 1.23
+      "dividendYield": 1.19
     },
     {
       "code": "6277",
@@ -133,7 +117,7 @@
       "exDate": "2026-12-08",
       "cashDividend": 2.3,
       "stockDividend": 0.0,
-      "dividendYield": 3.37
+      "dividendYield": 3.25
     },
     {
       "code": "00940",
@@ -157,7 +141,7 @@
       "exDate": "2026-12-10",
       "cashDividend": 3.0,
       "stockDividend": 0.0,
-      "dividendYield": 2.13
+      "dividendYield": 2.05
     },
     {
       "code": "6657",
@@ -173,7 +157,7 @@
       "exDate": "2026-12-11",
       "cashDividend": 0.386678,
       "stockDividend": 0.02416742,
-      "dividendYield": 0.46
+      "dividendYield": 0.42
     },
     {
       "code": "6994",
@@ -181,7 +165,7 @@
       "exDate": "2026-12-11",
       "cashDividend": 0.6067,
       "stockDividend": 0.0,
-      "dividendYield": 3.67
+      "dividendYield": 3.62
     },
     {
       "code": "00401A",
@@ -432,6 +416,38 @@
       "dividendYield": null
     },
     {
+      "code": "00710B",
+      "name": "復華彭博非投等債",
+      "exDate": "2026-12-17",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00711B",
+      "name": "復華彭博新興債",
+      "exDate": "2026-12-17",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00712",
+      "name": "復華富時不動產",
+      "exDate": "2026-12-17",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00929",
+      "name": "復華台灣科技優息",
+      "exDate": "2026-12-17",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
       "code": "01010T",
       "name": "京城樂富R1",
       "exDate": "2026-12-17",
@@ -440,12 +456,20 @@
       "dividendYield": 0.9
     },
     {
+      "code": "3040",
+      "name": "遠見",
+      "exDate": "2026-12-17",
+      "cashDividend": 3.5,
+      "stockDividend": 0.0,
+      "dividendYield": 15.87
+    },
+    {
       "code": "8070",
       "name": "長華*",
       "exDate": "2026-12-17",
       "cashDividend": 0.8,
       "stockDividend": 0.0,
-      "dividendYield": 1.74
+      "dividendYield": 1.67
     },
     {
       "code": "00728",
@@ -477,7 +501,7 @@
       "exDate": "2026-12-21",
       "cashDividend": 1.8,
       "stockDividend": 0.0,
-      "dividendYield": 4.49
+      "dividendYield": 4.48
     },
     {
       "code": "00907",
@@ -493,7 +517,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.46
+      "dividendYield": 2.45
     }
   ]
 }
