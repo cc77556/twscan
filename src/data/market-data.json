@@ -1,7 +1,7 @@
 {
   "title": "全球市場總覽",
-  "lastUpdated": "2026-12-05",
-  "fetchedAt": "2026-12-05T17:30:13+08:00",
+  "lastUpdated": "2026-12-06",
+  "fetchedAt": "2026-12-06T17:30:36+08:00",
   "source": "Yahoo Finance / CNN / TWSE",
   "sentiment": {
     "fearGreed": {
@@ -134,32 +134,32 @@
       "name": "美元指數",
       "symbol": "DX-Y.NYB",
       "value": 104.94,
-      "change": 0.55,
-      "changePercent": 0.53,
+      "change": 0.22,
+      "changePercent": 0.21,
       "flag": "💵"
     },
     {
       "name": "黃金",
       "symbol": "GC=F",
       "value": 3783.3,
-      "change": 117.5,
-      "changePercent": 3.21,
+      "change": 155.6,
+      "changePercent": 4.29,
       "flag": "🥇"
     },
     {
       "name": "原油 WTI",
       "symbol": "CL=F",
       "value": 83.15,
-      "change": 0.75,
-      "changePercent": 0.91,
+      "change": -3.26,
+      "changePercent": -3.77,
       "flag": "🛢️"
     },
     {
       "name": "比特幣",
       "symbol": "BTC-USD",
-      "value": 44485.99,
-      "change": -15135.59,
-      "changePercent": -25.39,
+      "value": 43978.06,
+      "change": -14889.93,
+      "changePercent": -25.29,
       "flag": "₿"
     }
   ],
