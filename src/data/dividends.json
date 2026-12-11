@@ -1,7 +1,7 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-10",
-  "fetchedAt": "2026-12-10T17:30:04+08:00",
+  "lastUpdated": "2026-12-11",
+  "fetchedAt": "2026-12-11T17:30:05+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
@@ -13,7 +13,7 @@
       "exDate": "2026-12-10",
       "cashDividend": 0.06,
       "stockDividend": 0.0,
-      "dividendYield": 0.54
+      "dividendYield": 0.53
     },
     {
       "code": "2330",
@@ -53,7 +53,7 @@
       "exDate": "2026-12-11",
       "cashDividend": 0.6067,
       "stockDividend": 0.0,
-      "dividendYield": 4.1
+      "dividendYield": 3.88
     },
     {
       "code": "00401A",
@@ -61,7 +61,7 @@
       "exDate": "2026-12-14",
       "cashDividend": 0.133,
       "stockDividend": 0.0,
-      "dividendYield": 1.2
+      "dividendYield": 1.18
     },
     {
       "code": "00936",
@@ -141,7 +141,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.8,
       "stockDividend": 0.0,
-      "dividendYield": 3.94
+      "dividendYield": 3.87
     },
     {
       "code": "00926",
@@ -165,7 +165,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.22,
       "stockDividend": 0.0,
-      "dividendYield": 1.24
+      "dividendYield": 1.22
     },
     {
       "code": "00944",
@@ -349,7 +349,7 @@
       "exDate": "2026-12-17",
       "cashDividend": 3.5,
       "stockDividend": 0.0,
-      "dividendYield": 16.63
+      "dividendYield": 15.7
     },
     {
       "code": "8070",
@@ -357,7 +357,7 @@
       "exDate": "2026-12-17",
       "cashDividend": 0.8,
       "stockDividend": 0.0,
-      "dividendYield": 1.72
+      "dividendYield": 1.68
     },
     {
       "code": "00728",
@@ -389,7 +389,7 @@
       "exDate": "2026-12-21",
       "cashDividend": 1.8,
       "stockDividend": 0.0,
-      "dividendYield": 4.62
+      "dividendYield": 4.56
     },
     {
       "code": "5306",
@@ -397,7 +397,7 @@
       "exDate": "2026-12-21",
       "cashDividend": 1.247762,
       "stockDividend": 0.0,
-      "dividendYield": 1.52
+      "dividendYield": 1.5
     },
     {
       "code": "1727",
@@ -437,7 +437,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 3.321435,
       "stockDividend": 0.0,
-      "dividendYield": 1.67
+      "dividendYield": 1.64
     },
     {
       "code": "2753",
@@ -445,7 +445,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 4.95238,
       "stockDividend": 0.0,
-      "dividendYield": 2.83
+      "dividendYield": 2.81
     },
     {
       "code": "5434",
@@ -461,7 +461,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.53
+      "dividendYield": 2.49
     },
     {
       "code": "7631",
@@ -469,7 +469,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.986552,
       "stockDividend": 0.0,
-      "dividendYield": 2.01
+      "dividendYield": 2.02
     }
   ]
 }
