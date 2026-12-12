@@ -1,7 +1,7 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-11",
-  "fetchedAt": "2026-12-11T17:30:05+08:00",
+  "lastUpdated": "2026-12-12",
+  "fetchedAt": "2026-12-12T17:30:04+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
@@ -13,7 +13,7 @@
       "exDate": "2026-12-10",
       "cashDividend": 0.06,
       "stockDividend": 0.0,
-      "dividendYield": 0.53
+      "dividendYield": 0.55
     },
     {
       "code": "2330",
@@ -21,7 +21,7 @@
       "exDate": "2026-12-10",
       "cashDividend": 7.000001,
       "stockDividend": 0.0,
-      "dividendYield": 0.33
+      "dividendYield": 0.35
     },
     {
       "code": "6438",
@@ -29,7 +29,7 @@
       "exDate": "2026-12-10",
       "cashDividend": 3.0,
       "stockDividend": 0.0,
-      "dividendYield": 2.21
+      "dividendYield": 2.42
     },
     {
       "code": "6657",
@@ -45,7 +45,7 @@
       "exDate": "2026-12-11",
       "cashDividend": 0.386678,
       "stockDividend": 0.02416742,
-      "dividendYield": 0.43
+      "dividendYield": 0.45
     },
     {
       "code": "6994",
@@ -53,7 +53,7 @@
       "exDate": "2026-12-11",
       "cashDividend": 0.6067,
       "stockDividend": 0.0,
-      "dividendYield": 3.88
+      "dividendYield": 4.41
     },
     {
       "code": "00401A",
@@ -61,23 +61,23 @@
       "exDate": "2026-12-14",
       "cashDividend": 0.133,
       "stockDividend": 0.0,
-      "dividendYield": 1.18
+      "dividendYield": 1.25
     },
     {
       "code": "00936",
       "name": "台新永續高息中小",
       "exDate": "2026-12-15",
-      "cashDividend": 0.0,
+      "cashDividend": 0.12,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.68
     },
     {
       "code": "00962",
       "name": "台新AI優息動能",
       "exDate": "2026-12-15",
-      "cashDividend": 0.0,
+      "cashDividend": 0.02,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.18
     },
     {
       "code": "00404A",
@@ -99,9 +99,9 @@
       "code": "00881",
       "name": "國泰台灣科技龍頭",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 1.35,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 3.6
     },
     {
       "code": "00896",
@@ -141,7 +141,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.8,
       "stockDividend": 0.0,
-      "dividendYield": 3.87
+      "dividendYield": 4.04
     },
     {
       "code": "00926",
@@ -165,7 +165,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.22,
       "stockDividend": 0.0,
-      "dividendYield": 1.22
+      "dividendYield": 1.25
     },
     {
       "code": "00944",
@@ -349,7 +349,7 @@
       "exDate": "2026-12-17",
       "cashDividend": 3.5,
       "stockDividend": 0.0,
-      "dividendYield": 15.7
+      "dividendYield": 16.47
     },
     {
       "code": "8070",
@@ -357,7 +357,7 @@
       "exDate": "2026-12-17",
       "cashDividend": 0.8,
       "stockDividend": 0.0,
-      "dividendYield": 1.68
+      "dividendYield": 1.76
     },
     {
       "code": "00728",
@@ -389,7 +389,7 @@
       "exDate": "2026-12-21",
       "cashDividend": 1.8,
       "stockDividend": 0.0,
-      "dividendYield": 4.56
+      "dividendYield": 4.52
     },
     {
       "code": "5306",
@@ -397,7 +397,7 @@
       "exDate": "2026-12-21",
       "cashDividend": 1.247762,
       "stockDividend": 0.0,
-      "dividendYield": 1.5
+      "dividendYield": 1.52
     },
     {
       "code": "1727",
@@ -437,7 +437,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 3.321435,
       "stockDividend": 0.0,
-      "dividendYield": 1.64
+      "dividendYield": 1.66
     },
     {
       "code": "2753",
@@ -445,7 +445,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 4.95238,
       "stockDividend": 0.0,
-      "dividendYield": 2.81
+      "dividendYield": 2.85
     },
     {
       "code": "5434",
@@ -461,7 +461,15 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.49
+      "dividendYield": 2.46
+    },
+    {
+      "code": "6831",
+      "name": "邁科",
+      "exDate": "2026-12-30",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
     },
     {
       "code": "7631",
@@ -469,7 +477,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.986552,
       "stockDividend": 0.0,
-      "dividendYield": 2.02
+      "dividendYield": 2.12
     }
   ]
 }
