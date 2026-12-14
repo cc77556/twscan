@@ -1,44 +1,12 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-13",
-  "fetchedAt": "2026-12-13T17:30:03+08:00",
+  "lastUpdated": "2026-12-14",
+  "fetchedAt": "2026-12-14T17:30:01+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
   "note": "資料每日自動更新自台灣證券交易所公開端點。",
   "stocks": [
-    {
-      "code": "00940",
-      "name": "元大台灣價值高息",
-      "exDate": "2026-12-10",
-      "cashDividend": 0.06,
-      "stockDividend": 0.0,
-      "dividendYield": 0.55
-    },
-    {
-      "code": "2330",
-      "name": "台積電",
-      "exDate": "2026-12-10",
-      "cashDividend": 7.000001,
-      "stockDividend": 0.0,
-      "dividendYield": 0.35
-    },
-    {
-      "code": "6438",
-      "name": "迅得",
-      "exDate": "2026-12-10",
-      "cashDividend": 3.0,
-      "stockDividend": 0.0,
-      "dividendYield": 2.42
-    },
-    {
-      "code": "6657",
-      "name": "華安",
-      "exDate": "2026-12-10",
-      "cashDividend": 0.0,
-      "stockDividend": 0.0,
-      "dividendYield": null
-    },
     {
       "code": "2236",
       "name": "百達-KY",
@@ -83,17 +51,17 @@
       "code": "00404A",
       "name": "主動聯博動能50",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.3,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 4.08
     },
     {
       "code": "00730",
       "name": "富邦臺灣優質高息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.12,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.47
     },
     {
       "code": "00881",
@@ -107,33 +75,33 @@
       "code": "00896",
       "name": "中信綠能及電動車",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.3,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.42
     },
     {
       "code": "00900",
       "name": "富邦特選高股息30",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.125,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.77
     },
     {
       "code": "00915",
       "name": "凱基優選高股息30",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.6,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 2.17
     },
     {
       "code": "00919",
       "name": "群益台灣精選高息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 1.25,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 4.72
     },
     {
       "code": "00921",
@@ -147,17 +115,17 @@
       "code": "00926",
       "name": "凱基全球菁英55",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 7.48
     },
     {
       "code": "00934",
       "name": "中信成長高股息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.4,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.61
     },
     {
       "code": "00943",
@@ -171,73 +139,73 @@
       "code": "00944",
       "name": "野村趨勢動能高息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.109,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.61
     },
     {
       "code": "00945B",
       "name": "凱基美國非投等債",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.097,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.67
     },
     {
       "code": "00952",
       "name": "凱基台灣AI50",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.12,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.93
     },
     {
       "code": "00961",
       "name": "FT臺灣永續高息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.06,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.53
     },
     {
       "code": "00963",
       "name": "中信全球高股息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.1,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.83
     },
     {
       "code": "00964",
       "name": "中信亞太高股息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.08,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.62
     },
     {
       "code": "00971",
       "name": "野村美國研發龍頭",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 1.0,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 6.12
     },
     {
       "code": "00972",
       "name": "野村日本動能高息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.22,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.0
     },
     {
       "code": "009802",
       "name": "富邦旗艦50",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.189,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.26
     },
     {
       "code": "009803",
@@ -251,57 +219,57 @@
       "code": "009809",
       "name": "富邦淨零ESG50",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.215,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.46
     },
     {
       "code": "00981A",
       "name": "主動統一台股增長",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.16,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.81
     },
     {
       "code": "00981T",
       "name": "平衡凱基雙核收息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.082,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.74
     },
     {
       "code": "00982D",
       "name": "主動富邦動態入息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.052,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.54
     },
     {
       "code": "00983D",
       "name": "主動富邦複合收益",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.061,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.61
     },
     {
       "code": "00991B",
       "name": "貝萊德A級公司債",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.074,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 0.48
     },
     {
       "code": "00999A",
       "name": "主動野村臺灣高息",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.132,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.66
     },
     {
       "code": "00710B",
@@ -460,6 +428,14 @@
       "name": "葡萄王",
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
+      "stockDividend": 0.0,
+      "dividendYield": 2.46
+    },
+    {
+      "code": "2247",
+      "name": "汎德永業",
+      "exDate": "2026-12-30",
+      "cashDividend": 5.0,
       "stockDividend": 0.0,
       "dividendYield": 2.46
     },
