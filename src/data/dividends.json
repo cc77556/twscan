@@ -1,35 +1,19 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-14",
-  "fetchedAt": "2026-12-14T17:30:01+08:00",
+  "lastUpdated": "2026-12-15",
+  "fetchedAt": "2026-12-15T17:30:00+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
   "note": "資料每日自動更新自台灣證券交易所公開端點。",
   "stocks": [
     {
-      "code": "2236",
-      "name": "百達-KY",
-      "exDate": "2026-12-11",
-      "cashDividend": 0.386678,
-      "stockDividend": 0.02416742,
-      "dividendYield": 0.45
-    },
-    {
-      "code": "6994",
-      "name": "富威電力",
-      "exDate": "2026-12-11",
-      "cashDividend": 0.6067,
-      "stockDividend": 0.0,
-      "dividendYield": 4.41
-    },
-    {
       "code": "00401A",
       "name": "主動摩根台灣鑫收",
       "exDate": "2026-12-14",
       "cashDividend": 0.133,
       "stockDividend": 0.0,
-      "dividendYield": 1.25
+      "dividendYield": 1.26
     },
     {
       "code": "00936",
@@ -37,7 +21,7 @@
       "exDate": "2026-12-15",
       "cashDividend": 0.12,
       "stockDividend": 0.0,
-      "dividendYield": 0.68
+      "dividendYield": 0.67
     },
     {
       "code": "00962",
@@ -53,7 +37,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.3,
       "stockDividend": 0.0,
-      "dividendYield": 4.08
+      "dividendYield": 4.03
     },
     {
       "code": "00730",
@@ -69,7 +53,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 1.35,
       "stockDividend": 0.0,
-      "dividendYield": 3.6
+      "dividendYield": 3.56
     },
     {
       "code": "00896",
@@ -85,7 +69,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.125,
       "stockDividend": 0.0,
-      "dividendYield": 0.77
+      "dividendYield": 0.76
     },
     {
       "code": "00915",
@@ -93,7 +77,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.6,
       "stockDividend": 0.0,
-      "dividendYield": 2.17
+      "dividendYield": 2.15
     },
     {
       "code": "00919",
@@ -117,7 +101,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 7.48
+      "dividendYield": 7.29
     },
     {
       "code": "00934",
@@ -133,7 +117,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.22,
       "stockDividend": 0.0,
-      "dividendYield": 1.25
+      "dividendYield": 1.24
     },
     {
       "code": "00944",
@@ -141,7 +125,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.109,
       "stockDividend": 0.0,
-      "dividendYield": 0.61
+      "dividendYield": 0.6
     },
     {
       "code": "00945B",
@@ -165,7 +149,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.06,
       "stockDividend": 0.0,
-      "dividendYield": 0.53
+      "dividendYield": 0.52
     },
     {
       "code": "00963",
@@ -189,7 +173,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 1.0,
       "stockDividend": 0.0,
-      "dividendYield": 6.12
+      "dividendYield": 6.01
     },
     {
       "code": "00972",
@@ -197,7 +181,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.22,
       "stockDividend": 0.0,
-      "dividendYield": 1.0
+      "dividendYield": 0.99
     },
     {
       "code": "009802",
@@ -205,15 +189,15 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.189,
       "stockDividend": 0.0,
-      "dividendYield": 1.26
+      "dividendYield": 1.25
     },
     {
       "code": "009803",
       "name": "玉山市值動能50",
       "exDate": "2026-12-16",
-      "cashDividend": 0.0,
+      "cashDividend": 0.19,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.16
     },
     {
       "code": "009809",
@@ -221,7 +205,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.215,
       "stockDividend": 0.0,
-      "dividendYield": 1.46
+      "dividendYield": 1.45
     },
     {
       "code": "00981A",
@@ -229,7 +213,7 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.16,
       "stockDividend": 0.0,
-      "dividendYield": 0.81
+      "dividendYield": 0.8
     },
     {
       "code": "00981T",
@@ -269,39 +253,39 @@
       "exDate": "2026-12-16",
       "cashDividend": 0.132,
       "stockDividend": 0.0,
-      "dividendYield": 1.66
+      "dividendYield": 1.64
     },
     {
       "code": "00710B",
       "name": "復華彭博非投等債",
       "exDate": "2026-12-17",
-      "cashDividend": 0.0,
+      "cashDividend": 0.39,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 2.06
     },
     {
       "code": "00711B",
       "name": "復華彭博新興債",
       "exDate": "2026-12-17",
-      "cashDividend": 0.0,
+      "cashDividend": 0.2,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.29
     },
     {
       "code": "00712",
       "name": "復華富時不動產",
       "exDate": "2026-12-17",
-      "cashDividend": 0.0,
+      "cashDividend": 0.195,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 2.87
     },
     {
       "code": "00929",
       "name": "復華台灣科技優息",
       "exDate": "2026-12-17",
-      "cashDividend": 0.0,
+      "cashDividend": 0.38,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 1.72
     },
     {
       "code": "01010T",
@@ -317,7 +301,7 @@
       "exDate": "2026-12-17",
       "cashDividend": 3.5,
       "stockDividend": 0.0,
-      "dividendYield": 16.47
+      "dividendYield": 15.84
     },
     {
       "code": "8070",
@@ -325,15 +309,15 @@
       "exDate": "2026-12-17",
       "cashDividend": 0.8,
       "stockDividend": 0.0,
-      "dividendYield": 1.76
+      "dividendYield": 1.74
     },
     {
       "code": "00728",
       "name": "第一金工業30",
       "exDate": "2026-12-18",
-      "cashDividend": 0.0,
+      "cashDividend": 2.706,
       "stockDividend": 0.0,
-      "dividendYield": null
+      "dividendYield": 5.47
     },
     {
       "code": "00918",
@@ -357,7 +341,7 @@
       "exDate": "2026-12-21",
       "cashDividend": 1.8,
       "stockDividend": 0.0,
-      "dividendYield": 4.52
+      "dividendYield": 4.51
     },
     {
       "code": "5306",
@@ -413,7 +397,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 4.95238,
       "stockDividend": 0.0,
-      "dividendYield": 2.85
+      "dividendYield": 2.86
     },
     {
       "code": "5434",
@@ -429,7 +413,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.46
+      "dividendYield": 2.49
     },
     {
       "code": "2247",
@@ -453,7 +437,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.986552,
       "stockDividend": 0.0,
-      "dividendYield": 2.12
+      "dividendYield": 2.18
     }
   ]
 }
