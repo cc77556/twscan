@@ -1,10 +1,20 @@
 {
   "title": "處置股票",
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "source": "TWSE",
-  "fetchedAt": "2026-12-20T17:30:02+08:00",
+  "fetchedAt": "2026-12-21T17:30:03+08:00",
   "isSampleData": false,
   "stocks": [
+    {
+      "code": "6614",
+      "name": "資拓宏宇",
+      "publishDate": "2026-12-18",
+      "count": 1,
+      "condition": "連續三次及當日沖銷標準",
+      "period": "115/12/21～115/12/30",
+      "measure": "人工管制撮合",
+      "reason": "該有價證券之交易，連續三個營業日及當日沖銷量百分比達本公司「公布注意交易資訊」標準。"
+    },
     {
       "code": "1795",
       "name": "美時",
