@@ -1,8 +1,8 @@
 {
   "title": "處置股票",
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "source": "TWSE",
-  "fetchedAt": "2026-12-22T17:30:02+08:00",
+  "fetchedAt": "2026-12-23T17:30:01+08:00",
   "isSampleData": false,
   "stocks": [
     {
@@ -22,16 +22,6 @@
       "count": 1,
       "condition": "連續三次",
       "period": "115/12/18～115/12/24",
-      "measure": "人工管制撮合",
-      "reason": "該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。"
-    },
-    {
-      "code": "8046",
-      "name": "南電",
-      "publishDate": "2026-12-15",
-      "count": 1,
-      "condition": "連續三次",
-      "period": "115/12/16～115/12/22",
       "measure": "人工管制撮合",
       "reason": "該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。"
     }
