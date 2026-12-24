@@ -1,7 +1,7 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-23",
-  "fetchedAt": "2026-12-23T17:30:03+08:00",
+  "lastUpdated": "2026-12-24",
+  "fetchedAt": "2026-12-24T17:30:02+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
@@ -37,7 +37,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 0.268,
       "stockDividend": 0.0,
-      "dividendYield": 1.64
+      "dividendYield": 1.7
     },
     {
       "code": "2474",
@@ -45,7 +45,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 3.321435,
       "stockDividend": 0.0,
-      "dividendYield": 1.72
+      "dividendYield": 1.75
     },
     {
       "code": "2753",
@@ -53,7 +53,7 @@
       "exDate": "2026-12-23",
       "cashDividend": 4.95238,
       "stockDividend": 0.0,
-      "dividendYield": 2.82
+      "dividendYield": 2.92
     },
     {
       "code": "5434",
@@ -69,7 +69,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.43
+      "dividendYield": 2.41
     },
     {
       "code": "2247",
@@ -77,7 +77,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 5.0,
       "stockDividend": 0.0,
-      "dividendYield": 2.48
+      "dividendYield": 2.45
     },
     {
       "code": "6831",
@@ -93,7 +93,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.986552,
       "stockDividend": 0.0,
-      "dividendYield": 1.99
+      "dividendYield": 2.0
     },
     {
       "code": "6885",
@@ -133,7 +133,7 @@
       "exDate": "2027-01-05",
       "cashDividend": 24.5,
       "stockDividend": 0.0,
-      "dividendYield": 0.66
+      "dividendYield": 0.7
     },
     {
       "code": "3026",
