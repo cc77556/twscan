@@ -1,7 +1,7 @@
 {
   "title": "全球市場總覽",
-  "lastUpdated": "2026-12-25",
-  "fetchedAt": "2026-12-25T17:30:13+08:00",
+  "lastUpdated": "2026-12-26",
+  "fetchedAt": "2026-12-26T17:30:19+08:00",
   "source": "Yahoo Finance / CNN / TWSE",
   "sentiment": {
     "fearGreed": {
@@ -126,8 +126,8 @@
       "name": "USD/TWD",
       "symbol": "USDTWD=X",
       "value": 32.98,
-      "change": -0.13,
-      "changePercent": -0.39,
+      "change": -0.12,
+      "changePercent": -0.36,
       "flag": "💱"
     },
     {
@@ -157,9 +157,9 @@
     {
       "name": "比特幣",
       "symbol": "BTC-USD",
-      "value": 50082.4,
-      "change": 5098.08,
-      "changePercent": 11.33,
+      "value": 49060.04,
+      "change": 1076.52,
+      "changePercent": 2.24,
       "flag": "₿"
     }
   ],
