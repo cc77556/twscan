@@ -1,7 +1,7 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-28",
-  "fetchedAt": "2026-12-28T17:30:03+08:00",
+  "lastUpdated": "2026-12-29",
+  "fetchedAt": "2026-12-29T17:30:04+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
@@ -13,7 +13,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.43
+      "dividendYield": 2.44
     },
     {
       "code": "2247",
@@ -21,7 +21,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 5.0,
       "stockDividend": 0.0,
-      "dividendYield": 2.44
+      "dividendYield": 2.48
     },
     {
       "code": "6831",
@@ -37,7 +37,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.986552,
       "stockDividend": 0.0,
-      "dividendYield": 2.02
+      "dividendYield": 2.06
     },
     {
       "code": "6885",
@@ -77,11 +77,19 @@
       "exDate": "2027-01-05",
       "cashDividend": 24.5,
       "stockDividend": 0.0,
-      "dividendYield": 0.7
+      "dividendYield": 0.71
     },
     {
       "code": "3026",
       "name": "禾伸堂",
+      "exDate": "2027-01-05",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
       "exDate": "2027-01-05",
       "cashDividend": 0.0,
       "stockDividend": 0.0,
