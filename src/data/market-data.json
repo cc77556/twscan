@@ -1,7 +1,7 @@
 {
   "title": "全球市場總覽",
   "lastUpdated": "2026-12-31",
-  "fetchedAt": "2026-12-31T18:41:41+08:00",
+  "fetchedAt": "2026-12-31T18:49:31+08:00",
   "source": "Yahoo Finance / CNN / TWSE",
   "sentiment": {
     "fearGreed": {
@@ -12,10 +12,10 @@
       "sourceUrl": "https://www.cnn.com/markets/fear-and-greed"
     },
     "vix": {
-      "value": 17.7,
+      "value": 17.67,
       "previous": 15.43,
-      "change": 2.27,
-      "changePercent": 14.71,
+      "change": 2.24,
+      "changePercent": 14.52,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
     }
@@ -126,16 +126,16 @@
       "name": "USD/TWD",
       "symbol": "USDTWD=X",
       "value": 33.11,
-      "change": 0.12,
-      "changePercent": 0.36,
+      "change": 0.13,
+      "changePercent": 0.39,
       "flag": "💱"
     },
     {
       "name": "美元指數",
       "symbol": "DX-Y.NYB",
-      "value": 107.02,
-      "change": 0.62,
-      "changePercent": 0.58,
+      "value": 106.98,
+      "change": 0.58,
+      "changePercent": 0.55,
       "flag": "💵"
     },
     {
@@ -157,9 +157,9 @@
     {
       "name": "比特幣",
       "symbol": "BTC-USD",
-      "value": 50962.54,
-      "change": 1725.55,
-      "changePercent": 3.5,
+      "value": 50928.73,
+      "change": 1691.74,
+      "changePercent": 3.44,
       "flag": "₿"
     }
   ],
