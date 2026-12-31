@@ -1,7 +1,7 @@
 {
   "title": "除權除息預告",
-  "lastUpdated": "2026-12-30",
-  "fetchedAt": "2026-12-30T22:44:25+08:00",
+  "lastUpdated": "2026-12-31",
+  "fetchedAt": "2026-12-31T18:41:24+08:00",
   "source": "TWSE（TWT48U 除權除息預告表）",
   "isSampleData": false,
   "disclaimer": "殖利率為本次現金股利除以最近收盤價之單次事件殖利率，非年化值；股票股利欄為無償配股率（新股/舊股）。",
@@ -13,7 +13,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.9,
       "stockDividend": 0.0,
-      "dividendYield": 2.41
+      "dividendYield": 2.53
     },
     {
       "code": "2247",
@@ -21,7 +21,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 5.0,
       "stockDividend": 0.0,
-      "dividendYield": 2.41
+      "dividendYield": 2.48
     },
     {
       "code": "6831",
@@ -37,7 +37,7 @@
       "exDate": "2026-12-30",
       "cashDividend": 1.986552,
       "stockDividend": 0.0,
-      "dividendYield": 1.99
+      "dividendYield": 2.01
     },
     {
       "code": "6885",
@@ -53,7 +53,7 @@
       "exDate": "2027-01-04",
       "cashDividend": 0.138,
       "stockDividend": 0.0,
-      "dividendYield": 2.2
+      "dividendYield": 2.21
     },
     {
       "code": "00939",
@@ -61,7 +61,7 @@
       "exDate": "2027-01-04",
       "cashDividend": 0.15,
       "stockDividend": 0.0,
-      "dividendYield": 0.73
+      "dividendYield": 0.72
     },
     {
       "code": "00984D",
@@ -77,7 +77,7 @@
       "exDate": "2027-01-05",
       "cashDividend": 24.5,
       "stockDividend": 0.0,
-      "dividendYield": 0.67
+      "dividendYield": 0.66
     },
     {
       "code": "3026",
@@ -136,17 +136,49 @@
       "dividendYield": null
     },
     {
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "exDate": "2027-01-15",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
       "code": "6931",
       "name": "青松健康",
       "exDate": "2027-01-18",
       "cashDividend": 0.12,
       "stockDividend": 0.0,
-      "dividendYield": 0.34
+      "dividendYield": 0.35
+    },
+    {
+      "code": "00927",
+      "name": "群益半導體收益",
+      "exDate": "2027-01-19",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "00944",
+      "name": "野村趨勢動能高息",
+      "exDate": "2027-01-19",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
     },
     {
       "code": "2025",
       "name": "千興",
       "exDate": "2027-01-19",
+      "cashDividend": 0.0,
+      "stockDividend": 0.0,
+      "dividendYield": null
+    },
+    {
+      "code": "0056",
+      "name": "元大高股息",
+      "exDate": "2027-01-22",
       "cashDividend": 0.0,
       "stockDividend": 0.0,
       "dividendYield": null
